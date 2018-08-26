@@ -12,7 +12,7 @@
 2.Config类,配置文件的数据在程序运行时不应该更改，所以不需要set方法。
 ```java
 @Component
-//reload默认为false，设置为true会热更新
+//reload默认为false，设置为true会热更新，默认10秒一次检查文件变化
 @Config(value = "test",reload = true)
 public class TestConfig {
     private Date time;
