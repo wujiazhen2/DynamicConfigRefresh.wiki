@@ -37,10 +37,11 @@ time=1996-05-21
 code=1
 test=test
 ``` 
-5. 通过@Autowired标签注入使用
+4. 通过@Autowired标签注入使用
 ```java
   @Autowired
    private TestConfig testConfig;
 
 ```
 
+为学习写的，考虑不周，敬请指教。
